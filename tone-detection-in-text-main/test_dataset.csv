@@ -1,18 +1,501 @@
 text,label
-"May I please have a moment of your time?",requesting
-"This is fantastic!",polite
-"I'm lost, can you point me in the right direction?",requesting
-"Ugh, I spilled my coffee.",angry
-"Is this the line for customer service?",questioning
-"These shoes are so comfortable!",polite
-"The movie was a total let down.",complaining
-"Can I try this on in a different size?",requesting
-"I'm curious to know your thoughts on this.",questioning
-"I apologize for the inconvenience.",polite
-"This process is too complicated!",angry
-"Could you recommend a good restaurant?",requesting
-"What are the ingredients in this dish?",questioning
-"Farewell!",polite
-"I'm extremely dissatisfied with the product.",angry
-"Would it be possible to speak to someone in the sales department?",requesting
-"I'm having difficulty completing this task.",questioning
+"Sup dude, what's new?",casual
+"Respond within the hour or the order will be cancelled.",urgent
+"It's chill, don't worry about it",casual
+"I can't figure out why my phone won't connect.",confused
+"Our wedding photos came back and they're gorgeous.",happy
+"I'm so thankful for the advice you gave me last week.",grateful
+"What's a good temperature for baking bread?",questioning
+"I wish to express my sincere appreciation for your consideration.",formal
+"I keep replaying our last conversation in my head.",sad
+"What time does the movie actually start?",questioning
+"I'm a morning person, if you count noon as morning.",humorous
+"Where did you get that jacket?",questioning
+"My phone's battery is the same as my enthusiasm: low and unreliable.",humorous
+"Hey, what are you doing here? I thought you moved!",surprised
+"Kindly confirm receipt of this message at your earliest convenience.",formal
+"I haven't slept well since the invention of the snooze button.",humorous
+"It was an honour to work with you.",polite
+"You can do it, I've seen how hard you've worked.",encouraging
+"I'm let down by how the season ended.",disappointed
+"What size are these shoes in euro sizing?",questioning
+"Did I miss something? Everyone is laughing but me.",confused
+"kk sounds good",casual
+"This recipe says to add flour but doesn't say how much.",confused
+"My dream is to be as relaxed as my cat during a thunderstorm.",humorous
+"We must ship this order by end of day or lose the deal.",urgent
+"Your hard work is going to pay off, I promise.",encouraging
+"It was so kind of you to bring dinner over.",grateful
+"Unreal, I just ran into my old teacher at the airport!",surprised
+"Couldn't be happier that the store ran out of the one thing I came for.",sarcastic
+"Would you mind if I opened a window?",requesting
+"Yeah sure, I'm cool with that",casual
+"The meeting has been rescheduled to the fifteenth of the month.",formal
+"All hands needed in the main hall immediately.",urgent
+"The enclosed statement reflects your balance as of today.",formal
+"All employees must complete the annual training by year-end.",formal
+"That update didn't fix anything I wanted fixed.",disappointed
+"Believe in your abilities, you're going to do great.",encouraging
+"So grateful for this beautiful day and good company.",grateful
+"I know you can handle this challenge.",encouraging
+"What's the passing grade for this course?",questioning
+"Just two more hours until the party starts!",excited
+"Forgive me for the interruption, I should have waited.",apologetic
+"Kindly update the password on the shared account.",requesting
+"I'm struggling to get out of bed these days.",sad
+"We regret to inform you that the position has been filled.",formal
+"Sorry about the dent in your car, I'll pay for the repair.",apologetic
+"Immediate attention needed, the pipe is leaking onto the electronics.",urgent
+"Can you save me a seat near the front?",requesting
+"We leave for Hawaii in the morning, so excited!",excited
+"The empty chair at dinner is hard to look at.",sad
+"We have to submit the grant before the portal closes.",urgent
+"They didn't even say sorry, which was a letdown.",disappointed
+"I expected the new phone to be much faster.",disappointed
+"Why is everything so expensive at the airport...",complaining
+"I've got a pit in my stomach about tomorrow.",worried
+"The explanation was so vague that I'm even more lost.",confused
+"I'm sorry that I was so distant lately.",apologetic
+"Everything about this day is just right.",happy
+"Thank you for your generosity, it will help so many families.",grateful
+"The hotel room was dirty and nothing like the listing.",disappointed
+"Holy smoke, the line disappeared in a blink.",surprised
+"Please send a reminder to everyone about Thursday.",requesting
+"Please call an ambulance, my neighbor collapsed!",urgent
+"Help, I locked my keys in the car and the baby is inside!",urgent
+"Ugh, my feet hurt from these shoes.",complaining
+"She walked in wearing the same dress, what a coincidence!",surprised
+"We start building the treehouse tomorrow, so psyched!",excited
+"Sorry for spilling that on your couch, I'll clean it right now.",apologetic
+"I feel like nothing is going right lately.",sad
+"So much junk mail in my box again.",complaining
+"My old neighborhood looks so different now, and it makes me sad.",sad
+"Thanks for lending a hand when I needed it most.",grateful
+"omg same, I was just thinking that",casual
+"I never finish what I start, except pizza.",humorous
+"Some people have a six-pack, I have a keg.",humorous
+"Let's get a table by the window if one's free.",requesting
+"Good afternoon, how can I help you today?",polite
+"I'm perplexed by this error that keeps popping up.",confused
+"Run for the exit, the alarm is going off!",urgent
+"Can someone please turn off the lights when they leave?",requesting
+"I'm so pleased with how the garden turned out.",happy
+"I can't sleep because I keep worrying about money.",worried
+"I appreciate your patience while I figured this out.",grateful
+"okay cool, thanks!",casual
+"I really miss the way things were last year.",sad
+"Rush this order please, the event starts tomorrow morning.",urgent
+"Thank you kindly, and please give my best to your wife.",polite
+"You're improving every single day, keep going.",encouraging
+"Oh my, I didn't see that coming at all.",surprised
+"I got the internship, I'm so delighted!",happy
+"My thanks to everyone who volunteered on Saturday.",grateful
+"I told my plants a joke and now they're laughing, or just wilting.",humorous
+"It's been a delight, do come again.",polite
+"I'm sad that we drifted apart.",sad
+"Can anyone explain how interest rates work?",questioning
+"The proposal was rejected, and I'm quite disheartened.",disappointed
+"Does this bike come assembled?",questioning
+"Send me the contract right away, we're about to lose the client.",urgent
+"I trust you had a pleasant weekend.",polite
+"This memorandum outlines the new procedures for visitors.",formal
+"I owe the whole team an apology for missing the deadline.",apologetic
+"I'm just really sad and don't know why.",sad
+"I didn't mean to ignore you, I'm really sorry.",apologetic
+"Yeah that works, see you soon",casual
+"I'm ecstatic about starting college in the fall.",excited
+"I'm blown away by how many people showed up.",surprised
+"Cool, let me know when you're free",casual
+"Could you lower the volume on the TV a bit?",requesting
+"Isn't it great that the office heater is only on in summer?",sarcastic
+"I'm sorry for bringing it up in front of everyone.",apologetic
+"What a pathetic excuse for a service!",angry
+"I never thought they'd say yes!",surprised
+"They overbooked the whole hotel and left us in the lobby, outrageous!",angry
+"I'm sick of him taking credit for my work!",angry
+"Are there any vegan options on the menu?",questioning
+"I apologize for the inconvenience and appreciate your patience.",apologetic
+"I can't relax until I know the test results.",worried
+"That was shockingly good for a first try.",surprised
+"That's a great start, keep building on it!",encouraging
+"Oh yeah, I'm sure the traffic will clear up any minute now.",sarcastic
+"You've got more strength than you give yourself credit for.",encouraging
+"I owe you a coffee, and then some, for your help today.",grateful
+"Warning: this coffee may contain traces of my sanity.",humorous
+"Can you tell the others to meet us at the gate?",requesting
+"The meal was cold and bland after all the hype.",disappointed
+"I hope you enjoy your stay with us.",polite
+"This semester is dragging on forever.",complaining
+"Go get them, you're more prepared than you know!",encouraging
+"Would you walk the dog while I'm at work?",requesting
+"I'm sorry about forgetting to call you back.",apologetic
+"Right, as if that's ever worked before.",sarcastic
+"I'm totally clueless about how this machine works.",confused
+"The doctor needs to see this report right away.",urgent
+"If I wanted to hear what's wrong with me, I'd read my bank statement.",humorous
+"Do you know when the next ferry leaves?",questioning
+"Wow, I can't believe how fast the year flew by.",surprised
+"I'm heading out, catch ya later",casual
+"This company is a joke and I'm cancelling everything.",angry
+"Wait, they're closing the shop after fifty years?",surprised
+"Got an A on my paper, what a great feeling!",happy
+"Lovely to see you all, please do sit down.",polite
+"Congratulations, you've set a new record for slowest reply.",sarcastic
+"We invite you to attend the inaugural ceremony.",formal
+"Thank you for sticking by me when things were bad.",grateful
+"Do I have to pay extra for checked bags?",questioning
+"The soup was lukewarm again today.",complaining
+"Your submission has been received and will be reviewed accordingly.",formal
+"Hooray, another seven-hour layover.",sarcastic
+"Stop parking in front of my driveway, I'm done asking nicely!",angry
+"How do I get a refund on an online order?",questioning
+"You're a natural at this, don't doubt it.",encouraging
+"I'm anxious about whether they'll like the gift.",worried
+"Be quiet, I'm trying to work and you keep shouting!",angry
+"Honestly, the more I read, the more confused I get.",confused
+"The kitchen is flooding, I need help right now!",urgent
+"Yeah no worries, take your time",casual
+"Please hurry, her flight boards in ten minutes.",urgent
+"Please address all correspondence to the director's office.",formal
+"Please share the folder with my email.",requesting
+"My mind keeps racing about the presentation.",worried
+"We're adopting a kitten this weekend!",excited
+"Are you serious? That actually worked?",surprised
+"Lovely, the pizza arrived cold and an hour late.",sarcastic
+"My coworker keeps microwaving fish in the break room.",complaining
+"Take a look at the attached draft and let me know what you think.",requesting
+"Guess who got front-row tickets?! Yes!",excited
+"We are pleased to announce a change in office hours.",formal
+"I have no idea what they want from me.",confused
+"Which floor is the registrar on?",questioning
+"They never have my size in stock.",complaining
+"Do enjoy the show.",polite
+"I used to be indecisive, but now I'm not so sure.",humorous
+"They're releasing the album at midnight, I'll be up!",excited
+"Can't wait to try the new cafe downtown!",excited
+"Could you give me a hand with this zipper?",requesting
+"I'm so over the constant construction noise next door.",complaining
+"Sure, I'll be thrilled to attend the mandatory fun event.",sarcastic
+"I can't believe they gave my seat away!",angry
+"I'm afraid they're going to cancel the event.",worried
+"It is our responsibility to ensure compliance with all regulations.",formal
+"This mattress topper is not worth the price.",complaining
+"Tuesdays are the worst, there's just so much to do.",complaining
+"Why is the screen showing a different language?",confused
+"I can't wait for the fireworks tonight!",excited
+"Oh, brilliant, the train is cancelled right when I'm already late.",sarcastic
+"I'm anxious about the move and everything that could go wrong.",worried
+"The conference will commence promptly at nine.",formal
+"Thank you for your inquiry, a representative will contact you shortly.",formal
+"My laptop fan sounds like a jet engine.",complaining
+"Christmas is almost here and I'm giddy!",excited
+"I thought you'd be proud of me, but you barely noticed.",disappointed
+"Hello, it's nice to hear from you again.",polite
+"It's okay to fall, just get back up.",encouraging
+"Oh, absolutely, because I was dying to work on my birthday.",sarcastic
+"I turned my life around, mostly because I got lost.",humorous
+"I'm good with whatever you decide",casual
+"I'm so uneasy about the way he's been acting.",worried
+"I'm so sorry for the late delivery, we're working to fix it.",apologetic
+"I speak fluent movie quotes and nothing else.",humorous
+"I'd expected a warmer welcome than that.",disappointed
+"We said goodbye at the station and I cried the whole ride home.",sad
+"Big announcement coming tomorrow, stay tuned!",excited
+"They promised so much and delivered very little.",disappointed
+"What does this symbol on the dashboard mean?",confused
+"I know I messed up, and I'm truly sorry.",apologetic
+"Learning is a journey, and you're doing great.",encouraging
+"The weather has been so gloomy this whole month.",complaining
+"Apologies for the noise, we'll keep it down from now on.",apologetic
+"Truly, I've never seen such a gripping email signature.",sarcastic
+"Nothing like a surprise bill to brighten my day.",sarcastic
+"Thank you for the surprise, it brightened my whole week.",grateful
+"Do it right now, we can't wait until later.",urgent
+"There's a storm coming and I'm worried about the kids getting home.",worried
+"The agreement is hereby executed by both parties.",formal
+"Is it okay if I bring a friend along?",questioning
+"I'm tired of cleaning up after everyone in this house.",complaining
+"I'm just kinda bored tbh",casual
+"I need that document signed within the next hour.",urgent
+"Whatever, I'm easy",casual
+"I've had it with this broken promise after broken promise.",angry
+"I'd like to switch my appointment to next Tuesday, please.",requesting
+"Well, that's a first, the bus actually came on time.",surprised
+"I'm amazed at how well the cake turned out.",surprised
+"Sorry, I'm not following the story at all.",confused
+"With best wishes for a happy retirement.",polite
+"She's late and she's not answering her phone, I'm getting really worried.",worried
+"I'm in a fantastic mood after that run.",happy
+"It was my last day at the shop and I'm gutted.",sad
+"We hiked to the top and the view was worth every step.",happy
+"So pumped for the tournament next month!",excited
+"I feel invisible at school lately.",sad
+"Oh wow, I had no idea this park was so big.",surprised
+"I'm uneasy about letting her travel alone.",worried
+"This is an emergency, someone must answer the phone!",urgent
+"Please accept this letter as my formal resignation.",formal
+"Yeah I'll probably swing by around 8",casual
+"The new season drops tomorrow, I'm so ready!",excited
+"Sunday brunch with my best friends was perfect.",happy
+"How thoughtful of you to call.",polite
+"I'm counting down the minutes to the kickoff!",excited
+"Spent the afternoon baking with my kids and I loved every minute.",happy
+"I'm mixed up about who's meeting whom.",confused
+"The surprise visit from my cousins made my week.",happy
+"I made a bad call, and I'm sorry it affected you.",apologetic
+"Your support has truly made a difference in my life.",grateful
+"He said yes, I'm the happiest person alive!",happy
+"The company reserves the right to modify these terms.",formal
+"We're moving into our dream home next month!",happy
+"I'd hoped to see more effort from everyone.",disappointed
+"This is the second time my order was wrong and nobody cares!",angry
+"Sorry I didn't reply sooner, I was away from my phone.",apologetic
+"Nobody remembered my anniversary, and it stings.",sad
+"nothing much, just hanging out",casual
+"Is it safe to swim here?",questioning
+"How many times do I have to ask you to stop?!",angry
+"Call security immediately, there's a stranger in the lobby!",urgent
+"just finished a game, wanna play another?",casual
+"Tomorrow we find out who got the lead role, I'm buzzing!",excited
+"I don't get why the price changed overnight.",confused
+"Hey, nice to see you, what's up?",casual
+"Every effort counts, and yours is impressive.",encouraging
+"I'm worried the project is falling behind.",worried
+"Why is the sky orange today?",questioning
+"My sincere apologies for the confusion about the date.",apologetic
+"We sincerely appreciate your prompt attention to this request.",formal
+"Please, after you.",polite
+"What a plot twist, I did not expect that!",surprised
+"Why did the tomato blush? Because it saw the salad dressing!",humorous
+"Cheerio, and mind how you go.",polite
+"The shower pressure here is awful.",complaining
+"I feel like I'm always the one who gets left behind.",sad
+"You embarrassed me in front of everyone!",angry
+"hey, u up for a movie later?",casual
+"This is absolute garbage, I want a replacement today!",angry
+"Why do the stairs in this building have to be so steep?",complaining
+"I can't tell you how much it meant that you showed up.",grateful
+"Wow, thanks for the totally helpful feedback, 'good job.'",sarcastic
+"I'm a little scared of how the interview will go.",worried
+"I haven't heard back about the loan and I'm nervous.",worried
+"Only one more week until my sister's wedding, eek!",excited
+"Take a breath, you'll figure it out.",encouraging
+"I was going to be productive today, but then my couch said hello.",humorous
+"Might I trouble you for a glass of water?",requesting
+"Your cooperation in this matter is greatly appreciated.",formal
+"I'm on edge waiting for the call.",worried
+"I'm sorry I snapped at you this morning.",apologetic
+"I don't understand the point of this assignment.",confused
+"I am writing on behalf of the organizing committee.",formal
+"I keep thinking something is wrong with the engine.",worried
+"Sure, because that's how physics works.",sarcastic
+"Are you sure this is the right address?",questioning
+"Could you check if my package has arrived?",requesting
+"I'd love to borrow that book when you finish it.",requesting
+"Can we please reschedule to a later date?",requesting
+"Oh, I'd love to work late again, it's my favorite thing.",sarcastic
+"I love how everything came together for the party!",happy
+"Excellent, the receipt says I owe even more now.",sarcastic
+"just grabbing a snack, you want anything?",casual
+"Beach day tomorrow, bring snacks and let's go!",excited
+"Today is a good day, and I'm not letting anything ruin it.",happy
+"My warmest congratulations on your engagement.",polite
+"Could I get that without onions?",requesting
+"The autumn leaves remind me of my grandfather and I feel wistful.",sad
+"Wishing you a joyful holiday season.",polite
+"The rules keep contradicting each other.",confused
+"It's the first warm day of the year and I'm loving it.",happy
+"Wait, why did they change the meeting time again?",confused
+"You made a hard day easier, thank you.",grateful
+"Everything on this menu looks the same to me.",confused
+"The new store opens tomorrow and I'm first in line!",excited
+"Terribly sorry for the delay, the line was long.",apologetic
+"I'm disappointed with the quality of the stitching.",disappointed
+"The match ended in a pretty bland draw, such a letdown.",disappointed
+"Gosh, you really outdid yourself with those instructions.",sarcastic
+"I can't tell if he's joking or serious.",confused
+"lol okay fair enough",casual
+"I'm furious, my phone got charged for something I never bought!",angry
+"He's gone and the apartment is unbearably quiet.",sad
+"The app crashes every time I open the camera.",complaining
+"I hope the journey wasn't too tiring.",polite
+"The only thing I run is late.",humorous
+"I'm thankful for the warm welcome you gave me.",grateful
+"Please cancel my subscription before it renews.",requesting
+"My sister called with great news and I'm so glad.",happy
+"How many people can fit in this elevator?",questioning
+"My house is clean, if you look at it from far enough away.",humorous
+"Attached is the revised schedule for your review.",formal
+"Dear Mr. Harris, I hope this letter finds you well.",formal
+"It's the first day of the festival, let's get loud!",excited
+"They called my name and I was completely stunned.",surprised
+"Yes, please, keep talking over me, I love it.",sarcastic
+"You've come so far and I'm proud of you.",encouraging
+"I just heard my favorite song on the radio, great start to the day!",happy
+"They call it a cheat day, but I call it Tuesday.",humorous
+"No biggie, we'll figure it out",casual
+"What a wonderful concert, I'm glowing.",happy
+"The cat just curled up on my lap and I feel so content.",happy
+"what's the deal with the construction on main street",questioning
+"Just nailed my first guitar solo, I feel awesome!",happy
+"Does this bus stop at the hospital?",questioning
+"Apologies for my tone in that last message.",apologetic
+"The system is down and every minute costs us money.",urgent
+"Splendid, now the vending machine is out of order too.",sarcastic
+"Show the world what you're made of!",encouraging
+"I'm nervous about speaking in front of such a big crowd.",worried
+"Haha I know right",casual
+"Quick, grab the bags, the train is pulling in!",urgent
+"My plants are finally sprouting and I couldn't be happier.",happy
+"It's already noon? I thought it was still morning!",surprised
+"I tried to be strong, but I'm hurting.",sad
+"Thanks for putting up with me through the tough semester.",grateful
+"Don't be hard on yourself, you're growing every day.",encouraging
+"The tickets were pricey and the show was lackluster.",disappointed
+"My dog ate my homework, and then he threw it up on the rug.",humorous
+"I'm not sure what I'm supposed to be doing here.",confused
+"Quit making excuses and fix the problem!",angry
+"honestly just ate cereal for dinner",casual
+"The airline food was bland and overpriced.",complaining
+"The demo was far less impressive than advertised.",disappointed
+"I'm so grateful to my parents for all they've sacrificed.",grateful
+"Wow, you cut your hair, I almost didn't recognize you!",surprised
+"Please allow me to get the door for you.",polite
+"The score was a total shock to everyone.",surprised
+"You're braver than you think, go for it!",encouraging
+"My heart sank when I saw her empty desk.",sad
+"My diet starts tomorrow, said me for the last three years.",humorous
+"Don't touch my car again!",angry
+"How often do the trains run on weekends?",questioning
+"Who gave you the right to read my messages?",angry
+"Please bring an extra blanket to room 204.",requesting
+"Our team just got promoted to the next league, I'm over the moon!",happy
+"Finally got my results back, and I'm dying to share!",excited
+"I'm lost, nothing on this form makes sense.",confused
+"The holidays are hard without her around.",sad
+"My favorite band is coming to town, tickets booked!",excited
+"It's been raining all day and I just feel blue.",sad
+"I'm unsure which form I'm supposed to fill out.",confused
+"I can't stand how arrogant you are!",angry
+"You finished the whole thing in one night? Impressive!",surprised
+"My landlord ignored every complaint and now the ceiling's collapsed, I'm raging.",angry
+"I need a copy of my transcript sent to this address.",requesting
+"It says exit but there's no door.",confused
+"I'm concerned that the deadline is too tight.",worried
+"Wait till you see the new design, you'll flip!",excited
+"How did the numbers end up so different?",confused
+"I have a nagging feeling that I've forgotten something.",worried
+"The line for the bathroom is ridiculously long.",complaining
+"You've been such a blessing to me this year.",grateful
+"Don't stop now, you're almost at the top!",encouraging
+"Huh, I could have sworn this was the right street.",confused
+"I'm scared I'll lose my job after the layoffs.",worried
+"I'm not saying I'm old, but my back goes out more than I do.",humorous
+"Thank you so much for staying with me at the hospital.",grateful
+"I tried to start a diet, but the cookies started talking to me.",humorous
+"Many thanks for all the help you gave me during the move.",grateful
+"Hurry, the line is closing and I'm almost at the front!",urgent
+"Please reply today, the registration is almost full.",urgent
+"That was a disgraceful way to run a meeting.",angry
+"How long does the visa process usually take?",questioning
+"A very good evening to you.",polite
+"I can't wipe this smile off my face!",happy
+"I thought the book would be more engaging.",disappointed
+"Following up on your inquiry, we can confirm availability.",formal
+"I've been planning this trip for months and it's finally happening!",excited
+"The kids grew up so fast and the house feels too quiet now.",sad
+"I really appreciate the ride to the airport this morning.",grateful
+"I apologize for the mistake on your bill.",apologetic
+"I feel so down about how things ended with my team.",sad
+"The whole neighborhood came out for the cookout and it was a blast.",happy
+"Thanks, genius, that fixed nothing at all.",sarcastic
+"I'm thankful for my friends who cheered me on.",grateful
+"Just here, scrolling through my feed",casual
+"This is going to be the best summer ever, I can feel it!",excited
+"I can't stand how long the tutorials are in this game.",complaining
+"This weekend felt lonely and long.",sad
+"The view from our room was nothing like the brochure.",disappointed
+"My alarm clock sounds like a dying cat, and I hit snooze out of sympathy.",humorous
+"I hope the roof holds up in this wind.",worried
+"Do you mind if we start the meeting ten minutes late?",requesting
+"What's the name of that song playing right now?",questioning
+"I can't wait any longer, I need an answer now!",urgent
+"The flight is delayed and I'm worried I'll miss my connection.",worried
+"It's a tough climb, but you're making it.",encouraging
+"You were fantastic out there, keep it up!",encouraging
+"You're not going to believe what just happened!",surprised
+"The play was a letdown after such strong reviews.",disappointed
+"I can't get over how much the town has changed.",surprised
+"The bus smells weird again.",complaining
+"It's so noisy in this library lately.",complaining
+"You've got a gift, don't let it go to waste.",encouraging
+"Who's in charge of booking the conference room?",questioning
+"I'm the reason the shampoo instructions say rinse and repeat.",humorous
+"It's a pity the lecture was canceled, I was looking forward to it.",disappointed
+"Sorry, I shouldn't have gone through your things.",apologetic
+"May your day be filled with sunshine.",polite
+"Gosh, it's so much colder than the forecast said.",surprised
+"Enough of your lies, I know the truth!",angry
+"How dare they close the road without any warning!",angry
+"I'm sorry for the trouble I caused you.",apologetic
+"Wow, what a surprise, another software update at the worst time.",sarcastic
+"I haven't felt like myself since he left.",sad
+"Quickly now, the oven is on fire!",urgent
+"What if the car breaks down on the highway?",worried
+"My flight got bumped and the airline just shrugged at me, I'm livid.",angry
+"It was careless of me, and I deeply regret it.",apologetic
+"Best of luck on your exam tomorrow.",polite
+"The movie had so much potential but fell short.",disappointed
+"Please book me a cab for six in the morning.",requesting
+"Has the delivery driver called yet?",questioning
+"I expected more from the final chapter.",disappointed
+"Awesome work, keep up that energy!",encouraging
+"You've got some nerve showing your face here after that.",angry
+"Pardon me, I didn't catch your name.",polite
+"It's the anniversary of when we lost dad.",sad
+"I just found twenty dollars in my old coat, no way!",surprised
+"Please keep my bag behind the counter until five.",requesting
+"Hmm, maybe, I'll let you know",casual
+"I'm grateful for this team and everything they do.",grateful
+"I'm afraid he won't make it in time for the ceremony.",worried
+"I can hardly wait for the holiday market!",excited
+"Kind regards and a happy new year to your team.",polite
+"Please forgive my forgetfulness, I'll make it right.",apologetic
+"Which of these two is the correct answer?",confused
+"What a lovely day to forget my wallet.",sarcastic
+"I would be most grateful for a written reply.",formal
+"Keep your chin up, brighter days are ahead.",encouraging
+"Don't let the setback discourage you, keep going.",encouraging
+"Oh, you went to the gym once? Quick, call the news.",sarcastic
+"Thanks for dropping by, take care on the way home.",polite
+"Move your car now, the tow truck is coming!",urgent
+"I'm fed up with how slow the checkout moves.",complaining
+"There are way too many steps to sign up for this thing.",complaining
+"I'm cheering for you from the sidelines.",encouraging
+"The trip was a bust, nothing went as planned.",disappointed
+"Would it be alright if I left early today?",requesting
+"Is that really how they make cheese?",questioning
+"I love how the wifi works everywhere but my room.",sarcastic
+"I'm worried about my parents driving in this fog.",worried
+"I'm on a roll today, mostly down the stairs.",humorous
+"I wish I could turn back time and fix things.",sad
+"Excuse me, would you care for some tea?",polite
+"It's lovely weather we're having, isn't it?",polite
+"The staff wasn't helpful, which was disappointing.",disappointed
+"The vending machine ate my money again.",complaining
+"I appreciate the time you took to review my application.",grateful
+"I'm forever grateful that you gave me a chance.",grateful
+"I'm so mad at how they treated my mother.",angry
+"Thanks a ton for fixing my laptop so fast.",grateful
+"I was really hoping we'd get the contract.",disappointed
+"I'm sorry for not listening to you earlier.",apologetic
+"It didn't meet my expectations at all.",disappointed
+"Ads before every single video, it's exhausting.",complaining
+"Please be informed that the application deadline has passed.",formal
+"I feel horrible about the misunderstanding.",apologetic
+"We finally paid off the car, I feel free!",happy
+"Whoa, I didn't realize you were a champion swimmer!",surprised
+"Why don't skeletons fight each other? They don't have the guts!",humorous
+"Don't delay, the offer ends at midnight.",urgent
+"That's just great, my battery died during the one call that mattered.",sarcastic
+"I will not tolerate being spoken to like that.",angry
